@@ -1,0 +1,12 @@
+.outerContainer{
+    display: grid;
+    grid-auto-rows: 1fr;
+    margin-left:10%;
+    margin-right:10%;
+}
+.profileContainer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:10;
+    padding:20px;
+}
